@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Twitter Card</title>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body style="font-family: Arial;">
+
+    <div style="
+        width: 300px;
+        padding: 30px 20px;
+        text-align: center;
+        border: 2px solid black;
+        border-radius: 5px;
+        margin: 50px auto;
+        box-sizing: border-box;
+    ">
+
+        <i class="fa-brands fa-twitter"
+        style="font-size: 65px; color: black;"></i>
+
+        <h1 style="font-size: 30px;">TWITTER</h1>
+
+        <p style="
+            font-size: 18px;
+            line-height: 28px;
+            color: #333;
+        ">
+            Lorem ipsum dolor sit amet,
+            consectetur adipisicing elit.
+            Expedita ullam aliquid non eligendi,
+            nemo est neque reiciendis error?
+        </p>
+
+        <button style="
+            width: 100%;
+            padding: 17px;
+            border: none;
+            border-radius: 30px;
+            background-color: black;
+            color: white;
+            font-size: 16px;
+        ">
+            READ MORE
+        </button>
+
+    </div>
+
+</body>
+</html>

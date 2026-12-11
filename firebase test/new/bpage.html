@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Resume Builder</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header/Navigation */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            margin-bottom: 40px;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #2e7d32; /* Dark green */
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+        
+        .nav-links a:hover {
+            color: #1565c0; /* Blue */
+        }
+        
+        .auth-buttons {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .auth-btn {
+            padding: 8px 20px;
+            border-radius: 5px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+        
+        .login-btn {
+            background: transparent;
+            border: 1px solid #1565c0; /* Blue */
+            color: #1565c0;
+        }
+        
+        .signup-btn {
+            background-color: #1565c0; /* Blue */
+            color: white;
+            border: none;
+        }
+        
+        /* Hero Section */
+        .hero {
+            display: flex;
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+        
+        .hero-content {
+            flex: 1;
+        }
+        
+        .hero-title {
+            font-size: 2.5rem;
+            color: #2e7d32; /* Dark green */
+            margin-bottom: 20px;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #555;
+        }
+        
+        .action-buttons {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .action-btn {
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+        
+        .create-btn {
+            background-color: #2e7d32; /* Dark green */
+            color: white;
+            border: none;
+        }
+        
+        .search-btn {
+            background-color: #1565c0; /* Blue */
+            color: white;
+            border: none;
+        }
+        
+        .action-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .hero-description {
+            color: #666;
+            max-width: 500px;
+            line-height: 1.7;
+        }
+        
+        /* Resume Preview */
+        .resume-preview {
+            flex: 1;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .resume-name {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .resume-title {
+            color: #1565c0; /* Blue */
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+        
+        .resume-contact {
+            color: #666;
+            margin-bottom: 20px;
+        }
+        
+        .resume-section {
+            margin-top: 20px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+            }
+            
+            .action-buttons {
+                flex-direction: column;
+            }
+            
+            .nav-links {
+                display: none; /* Simplified for mobile */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">PERSONAL PORTFOLIO MANAGEMENT</div>
+            <nav class="nav-links">
+                <a href="#">Services</a>
+                <a href="#">Resume Builder</a>
+                <a href="#">Job Search</a>
+                <a href="#">Auto Apply</a>
+                <a href="#">Career Advice</a>
+            </nav>
+            <div class="auth-buttons">
+                <a href="index.html" class="auth-btn login-btn">Go to Dashboard</a>
+
+            </div>
+        </header>
+        
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Professional Resume Builder</h1>
+                <p class="hero-subtitle">Get hired with the ultimate Resume Builder</p>
+                
+                <div class="action-buttons">
+                    <button class="action-btn create-btn">Create my resume</button>
+                    <button class="action-btn search-btn">Search resume</button>
+                </div>
+                
+                <p class="hero-description">
+                    Use tested and proven professional resume templates that match what employers look for. 
+                    Powerful and precise tools at your fingertips. Easy and fast.
+                </p>
+            </div>
+            
+            <div class="resume-preview">
+                <h2 class="resume-name">JORCE SANDERS</h2>
+                <p class="resume-title">personal portfolio</p>
+                <p class="resume-contact">resumebuilder@gmail.com<br></p>
+                
+                <div class="resume-section">
+                    <p>From Blank Page to Hired - Faster Than Ever"</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Add your JavaScript functionality here
+        document.querySelector('.create-btn').addEventListener('click', function() {
+            // Add create resume functionality
+            console.log('Create Resume clicked');
+        });
+        
+        document.querySelector('.search-btn').addEventListener('click', function() {
+            // Add search resume functionality
+            console.log('Search Resume clicked');
+        });
+    </script>
+</body>
+</html>

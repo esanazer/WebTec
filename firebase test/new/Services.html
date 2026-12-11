@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #2575fc;
+            color: white;
+            padding: 20px;
+        }
+
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+            margin: 15px;
+            padding: 20px;
+            width: 250px;
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: scale(1.05);
+        }
+
+        h2 {
+            color: #2575fc;
+        }
+
+        .back-btn {
+            margin: 20px;
+            padding: 10px 20px;
+            background-color: #2575fc;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background-color: #1a5bb8;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Our Services</h1>
+        <p>We provide the best tools to build your career.</p>
+    </header>
+    
+    <section class="services">
+        <div class="service-card">
+            <h2>Resume Building</h2>
+            <p>Create a professional resume in minutes with our easy-to-use tools.</p>
+        </div>
+        
+        <div class="service-card">
+            <h2>Resume Templates</h2>
+            <p>Choose from multiple modern and stylish resume templates.</p>
+        </div>
+        
+        <div class="service-card">
+            <h2>Job Search Assistance</h2>
+            <p>Find the right job with our job search and application tracking system.</p>
+        </div>
+        
+        <div class="service-card">
+            <h2>Professional Review</h2>
+            <p>Get expert feedback to improve your resume and increase job opportunities.</p>
+        </div>
+        
+        <div class="service-card">
+            <h2>Explore Resumes</h2>
+            <p>View and learn from other professionals’ resumes to build yours better.</p>
+        </div>
+    </section>
+    
+    <button class="back-btn" onclick="window.location.href='homepage.html'">Go Back</button>
+
+    
+    <script>
+        function goBack() {
+            window.history.back();
+        }
+    </script>
+</body>
+</html>
