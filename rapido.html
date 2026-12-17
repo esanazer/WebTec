@@ -1,0 +1,634 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rapido Website Clone</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: white;
+}
+
+/* NAVBAR */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 35px;
+    font-weight: bold;
+    color: #f9b900;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #e5a800;
+}
+
+.download {
+    background-color: black;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 8%;
+    background-color: #fff8df;
+    min-height: 500px;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    font-size: 20px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.hero-text button {
+    margin-top: 25px;
+    padding: 15px 30px;
+    background-color: #ffc400;
+    border: none;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero-image {
+    width: 45%;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* SERVICES */
+
+.services {
+    text-align: center;
+    padding: 70px 8%;
+}
+
+.services h1 {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    width: 220px;
+    padding: 30px 20px;
+    background-color: #fff8df;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.service-card img {
+    width: 100%;
+    height: 130px;
+    object-fit: contain;
+}
+
+.service-card h2 {
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+.service-card p {
+    margin-top: 10px;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* WHAT WE OFFER */
+
+.offer {
+    padding: 70px 8%;
+    background-color: #fff9e6;
+    text-align: center;
+}
+
+.offer h1 {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.offer-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.offer-card {
+    background-color: white;
+    width: 280px;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.offer-card h2 {
+    margin-bottom: 15px;
+}
+
+.offer-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* EARN WITH RAPIDO */
+
+.earn {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 80px 8%;
+}
+
+.earn-text {
+    width: 45%;
+}
+
+.earn-text h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.earn-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.earn-text button {
+    background-color: #ffc400;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    margin-top: 25px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.earn-image {
+    width: 40%;
+}
+
+.earn-image img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* FAQ */
+
+.faq {
+    padding: 70px 10%;
+    background-color: #fff9e6;
+}
+
+.faq h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 35px;
+}
+
+.faq-box {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+/* DOWNLOAD */
+
+.download-section {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.download-section h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.download-section p {
+    color: #555;
+    font-size: 18px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 50px 8%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-box h2 {
+    color: #ffc400;
+    margin-bottom: 20px;
+}
+
+.footer-box p {
+    margin-bottom: 12px;
+    color: #ddd;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid gray;
+    padding-top: 20px;
+    color: #aaa;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .hero-text,
+    .hero-image,
+    .earn-text,
+    .earn-image {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .earn {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+
+    <div class="logo">rapido</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Safety</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="#">Press</a>
+        <a href="#">Contact Us</a>
+    </nav>
+
+    <button class="download">Download App</button>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>India's #1 Ride-hailing App</h1>
+
+        <p>
+            Quick, Affordable rides at your doorstep.
+            Travel anywhere with Rapido Bike Taxi,
+            Auto and Cab services.
+        </p>
+
+        <button>Download Rapido</button>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=900"
+        alt="Bike Ride">
+
+    </div>
+
+</section>
+
+
+<!-- OUR SERVICES -->
+
+<section class="services">
+
+    <h1>Our Services</h1>
+
+    <div class="service-container">
+
+        <div class="service-card">
+
+            <img src="https://www.rapido.bike/images/home_img_new.webp" alt="Bike Taxi">
+
+            <h2>Bike-Taxi</h2>
+
+            <p>Beat traffic, ride quicker.</p>
+
+        </div>
+
+        <div class="service-card">
+
+            <img src="https://images.unsplash.com/photo-1633678556612-9e7fbc1a8c9e?w=500" alt="Auto">
+
+            <h2>Auto</h2>
+
+            <p>Everyday autos, made easy.</p>
+
+        </div>
+
+        <div class="service-card">
+
+            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=500" alt="Cab">
+
+            <h2>Cab</h2>
+
+            <p>Comfort for every journey.</p>
+
+        </div>
+
+        <div class="service-card">
+
+            <img src="https://images.unsplash.com/photo-1580674285054-bed31e145f59?w=500" alt="Parcel">
+
+            <h2>Parcel</h2>
+
+            <p>Quick and secure deliveries.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WHAT WE OFFER -->
+
+<section class="offer">
+
+    <h1>What We Offer</h1>
+
+    <div class="offer-container">
+
+        <div class="offer-card">
+
+            <h2>Quick Pickup</h2>
+
+            <p>
+                Pickups within minutes that help
+                you save time on every ride.
+            </p>
+
+        </div>
+
+        <div class="offer-card">
+
+            <h2>Best Fares</h2>
+
+            <p>
+                Affordable prices designed
+                for everyday rides.
+            </p>
+
+        </div>
+
+        <div class="offer-card">
+
+            <h2>Never Too Far</h2>
+
+            <p>
+                Find a Rapido ride close
+                to you whenever you need it.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EARN WITH RAPIDO -->
+
+<section class="earn">
+
+    <div class="earn-text">
+
+        <h1>Earn with Rapido</h1>
+
+        <p>
+            Become a Rapido Captain.
+            Ride when you want, work how
+            you want, and earn on your
+            own terms.
+        </p>
+
+        <button>Start Earning</button>
+
+    </div>
+
+    <div class="earn-image">
+
+        <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=900"
+        alt="Rapido Captain">
+
+    </div>
+
+</section>
+
+
+<!-- FAQ SECTION -->
+
+<section class="faq">
+
+    <h1>Frequently Asked Questions</h1>
+
+    <div class="faq-box">
+        How can I book a ride with Rapido?
+    </div>
+
+    <div class="faq-box">
+        What are the available ride options?
+    </div>
+
+    <div class="faq-box">
+        How do I know the estimated fare?
+    </div>
+
+    <div class="faq-box">
+        Can I track my ride in real-time?
+    </div>
+
+    <div class="faq-box">
+        Can I schedule a ride in advance?
+    </div>
+
+</section>
+
+
+<!-- DOWNLOAD SECTION -->
+
+<section class="download-section">
+
+    <h1>Download Now</h1>
+
+    <p>Experience quick and affordable rides with Rapido.</p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+
+            <h2>rapido</h2>
+
+            <p>India's #1 Ride-hailing App</p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h2>About</h2>
+
+            <p>About Us</p>
+            <p>Careers</p>
+            <p>Blog</p>
+            <p>Press</p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h2>Services</h2>
+
+            <p>Bike Taxi</p>
+            <p>Auto</p>
+            <p>Cab</p>
+            <p>Parcel</p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h2>Support</h2>
+
+            <p>Contact Us</p>
+            <p>Privacy Policy</p>
+            <p>Safety</p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        <p>© 2026 Rapido Clone. Practice Project.</p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
