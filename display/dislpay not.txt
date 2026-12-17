@@ -1,0 +1,81 @@
+display properties
+_________________
+
+
+
+inline-block::
+the elements will occupy only the content space and they will be 
+display within the same line as well as we can assingn the propwerty like hight and width
+
+flex::
+flex is used to arrange the item on one diamention either row or coloum 
+whenever we applay display:flex to any element that element become flex
+ container and all direct child will become flex items
+
+ flex container has main axis and a cross axis all the items will ne arranged on main axis 
+
+-------prpoerty-----
+* justify content 
+*flex
+
+justify content;;
+justify content is used to arrange the items on main axis the values of justify content
+left/start 
+
+
+<--align items-->
+its is used to arrange the elements of cross
+axis if there is singhe row we can alingn 
+items the value are start,end,center
+
+<----flex---->
+its is used change the direction of main axis 
+the default value is row 
+the values are 
+1.row
+2.row reverse
+3.coloum
+4.colum reverse
+
+<-----flex wrap---->
+its is used to control that if the items should be displayed in singhe row or they must be wrapped
+the values are 
+1,nowrap(defaut)
+2.wrap
+3.wrap-reverse
+
+<---align content--->
+this prpoerty is used if there are multiple 
+row in the cross axis ,it can accept all the 
+values of justify content.
+
+<---flex-flow----->
+it is combination of flex-direction 
+and flex wrap ,it can accept both values 
+seperated by space(fhex-flow :coloum wrap)
+
+<---gap----->
+it is used to provide the gap b/w the 
+rows and coloum (gap:eow-gap coloum-gap)
+
+
+
+<<PROPERTY OF FLEX ITEMS
+1.order
+its used to define the position of an item 
+in the main axis the default value is 0
+if you give value ,ore than other element will mone to last in main axis
+
+2.flex grow
+its used to grow the element size in the main axis 
+default value is 0
+
+3.flex-shrink
+it is used to shink/decrease the elemnt size
+in the main axis 
+if the element have more size than
+that of container they will shrink in the size
+
+4.align self
+it is used to move a specific 
+element in the cross axis the values are-->start,center,end
